@@ -14,7 +14,7 @@ Deutsch Connect vereinfacht strukturierte Bewerbungsprozesse für Interessierte,
 
 ## Einblicke in die Benutzeroberfläche
 
-Die folgenden Original-Screenshots zeigen die deutsche Oberfläche des Portals. Es werden keine personenbezogenen Antrags- oder Kundendaten gezeigt.
+Die folgenden Original-Screenshots zeigen die deutsche Oberfläche des Portals. Die gezeigten Formulare und Antragsübersichten enthalten ausschließlich Test- und Demodaten.
 
 ### Startseite
 
@@ -40,6 +40,12 @@ Fortschrittsanzeige, strukturierte Eingabefelder und sprachabhängige Formularsc
 ![Formularschritt Studienziel](screenshots/bewerbung-studienziel.png)
 
 </details>
+
+### Administrationsbereich
+
+Übersicht eingereichter Anträge mit Antragsnummer, Datum, Name, Beratungsweg, Land und Bearbeitungsstatus. Alle gezeigten Einträge sind Demodaten.
+
+![Antragsübersicht im Administrationsbereich mit Demodaten](screenshots/admin-demo.png)
 
 ## Funktionen
 
