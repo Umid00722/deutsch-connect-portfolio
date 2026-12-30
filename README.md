@@ -47,6 +47,15 @@ Fortschrittsanzeige, strukturierte Eingabefelder und sprachabhängige Formularsc
 
 ![Antragsübersicht im Administrationsbereich mit Demodaten](screenshots/admin-demo.png)
 
+<details>
+<summary>Dokumentenverwaltung mit Testdateien anzeigen</summary>
+
+Hochgeladene Dokumente werden nach Kategorie angezeigt und lassen sich in der Verwaltungsoberfläche öffnen oder herunterladen. Die Abbildung enthält nur Testdateien; keine Dokumentinhalte sind veröffentlicht.
+
+![Dokumentenübersicht mit Testdateien](screenshots/admin-dokumente.png)
+
+</details>
+
 ## Funktionen
 
 | Bereich | Beschreibung |
