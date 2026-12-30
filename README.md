@@ -31,11 +31,13 @@ Ausbildung, Arbeit und Studienkolleg stehen als getrennte Beratungswege zur Ausw
 Fortschrittsanzeige, strukturierte Eingabefelder und sprachabhängige Formularschritte.
 
 <details>
-<summary>Formularschritte: Bildung und Sprachen anzeigen</summary>
+<summary>Formularschritte: Bildung, Sprachen und Studienziel anzeigen</summary>
 
 ![Formularschritt Bildung](screenshots/bewerbung-bildung.png)
 
 ![Formularschritt Sprachen](screenshots/bewerbung-sprachen.png)
+
+![Formularschritt Studienziel](screenshots/bewerbung-studienziel.png)
 
 </details>
 
