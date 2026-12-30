@@ -12,6 +12,33 @@
 
 Deutsch Connect vereinfacht strukturierte Bewerbungsprozesse für Interessierte, die in Deutschland arbeiten oder studieren möchten. Interessierte wählen einen Beratungsweg, füllen ein mehrstufiges Formular aus und können Dokumente hochladen. Mitarbeitende erhalten eine geschützte Verwaltungsoberfläche, um Anträge zu sichten und ihren Bearbeitungsstatus zu verwalten.
 
+## Einblicke in die Benutzeroberfläche
+
+Die folgenden Original-Screenshots zeigen die deutsche Oberfläche des Portals. Es werden keine personenbezogenen Antrags- oder Kundendaten gezeigt.
+
+### Startseite
+
+![Startseite von Deutsch Connect](screenshots/startseite.png)
+
+### Beratungswege
+
+Ausbildung, Arbeit und Studienkolleg stehen als getrennte Beratungswege zur Auswahl.
+
+![Auswahl der Beratungswege](screenshots/beratungswege.png)
+
+### Mehrstufiger Bewerbungsassistent
+
+Fortschrittsanzeige, strukturierte Eingabefelder und sprachabhängige Formularschritte.
+
+<details>
+<summary>Formularschritte: Bildung und Sprachen anzeigen</summary>
+
+![Formularschritt Bildung](screenshots/bewerbung-bildung.png)
+
+![Formularschritt Sprachen](screenshots/bewerbung-sprachen.png)
+
+</details>
+
 ## Funktionen
 
 | Bereich | Beschreibung |
